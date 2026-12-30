@@ -17,21 +17,21 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-30｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
 
 <h2>一句話</h2>
-<p>沒有帳號。你的翻譯紀錄、收藏和照片縮圖都只存在你的手機上。免費版的文字翻譯在手機上處理；只有你按「AI 重翻」時，那一段文字才會送到我們的伺服器交給 AI 翻譯，不保存。使用「AI 翻譯」（訂閱後的文字、語音、對話翻譯）或「拍照翻譯」時，那段文字或那張照片也會經由我們的伺服器送到 Google Gemini 處理；伺服器不保存文字與照片，只記一筆不含內容的用量。只有你主動「回報問題／建議」時，那則內容才會保存下來。免費版會在歷史列表顯示一格 Google AdMob 的廣告（翻譯途中不會出現），訂閱或購買「去除廣告」後就沒有；我們不賣資料，除了 AdMob 沒有其他廣告或分析追蹤 SDK。</p>
+<p>沒有帳號。你的翻譯紀錄、收藏和照片縮圖存在手機上，也可能隨系統備份或由你匯出。免費版的文字翻譯在手機上處理；只有你按「AI 重翻」時，那一段文字才會送到我們的伺服器交給 AI 翻譯，不保存。使用「AI 翻譯」（訂閱後的文字、語音、對話翻譯）或「拍照翻譯」時，那段文字或那張照片也會經由我們的伺服器送到 Google Gemini 處理；伺服器不保存文字與照片，只記一筆不含內容的用量。只有你主動「回報問題／建議」時，那則內容才會保存下來。免費版會在歷史列表顯示一格 Google AdMob 的廣告（翻譯途中不會出現），訂閱或購買「去除廣告」後就沒有；我們不賣資料，除了 AdMob 沒有其他廣告或分析追蹤 SDK。</p>
 
 <h2>離開手機的資料</h2>
 <table>
 <tr><th>資料</th><th>什麼時候送出</th><th>送去哪裡、做什麼</th><th>保留多久</th></tr>
-<tr><td>要翻譯的文字（一次最多 2,000 字），連同來源／目標語言與你選的情境</td><td>訂閱者使用 AI 翻譯時（打字、說話、對話辨識出來的文字）；點譯文裡的詞查其他譯法時，會送出那個詞、原文與譯文。免費版的文字翻譯在手機上處理，只有你按「AI 重翻」時，那一段文字才會送出</td><td>我們的翻譯伺服器轉送給 Google Gemini API 翻譯，再把譯文傳回 App</td><td>伺服器只在記憶體處理這一次請求，不寫入硬碟、不留存。Google 的保留方式見下方「Google Gemini」</td></tr>
-<tr><td>照片（送出前縮到長邊 1600 像素的 JPEG），連同目標語言與模式（一般／菜單藥妝）</td><td>你在「拍照翻譯」拍照或從相簿選一張照片時；使用「即時鏡頭」（訂閱功能）時，手機拿穩後 App 會自動擷取一張鏡頭畫面送出，移動後再拿穩會再送，按暫停或離開畫面就停；使用「手寫」而手機無法辨識該語言時，手寫板上的筆跡圖片也照這列處理</td><td>同上，由 Gemini 認出照片上的文字並翻譯（菜單藥妝模式另外產生逐項說明）</td><td>同上</td></tr>
-<tr><td>Play Integrity 驗證碼（手機上的 Google Play 服務產生，內容是「這個 App 是不是從 Google Play 安裝、手機有沒有被改過」的判定，並綁一段由裝置識別碼和一次性編號組成的核對碼；不含你的文字、照片或帳號）</td><td>免費版每次使用 AI 功能時</td><td>擋掉假冒 App 盜用免費次數；我們的伺服器把它交給 Google 解開，只看判定結果</td><td>驗證碼不儲存，處理完就丟棄；只把判定結果（例如「通過」）記在用量紀錄裡</td></tr>
+<tr><td>要翻譯的文字（一次最多 2,000 字），連同來源／目標語言，以及請求中適用的情境、語氣、讀音、介面語言與草稿識別碼等設定</td><td>訂閱者使用 AI 翻譯時（打字、說話、對話辨識出來的文字）；點譯文裡的詞查其他譯法時，會送出那個詞、原文與譯文。網頁翻譯的段落和長時間轉錄的文字也會分段送出；從其他 App 選字分享或剪貼簿帶入的文字，使用 AI 翻譯時也一樣。免費版平常在手機翻譯，只有按「AI 重翻」才送出那段文字，每天最多 5 次</td><td>我們的翻譯伺服器轉送給 Google Gemini API 翻譯，再把譯文傳回 App</td><td>伺服器只在記憶體處理這一次請求，不寫入硬碟、不留存。Google 的保留方式見下方「Google Gemini」</td></tr>
+<tr><td>照片（送出前縮到長邊 1600 像素的 JPEG），連同目標語言與模式（一般／菜單藥妝）</td><td>你在「拍照翻譯」拍照或從相簿選一張照片時；使用「即時鏡頭」（訂閱功能）時，手機拿穩後 App 會自動擷取一張鏡頭畫面送出，移動後再拿穩會再送，按暫停或離開畫面就停；使用「手寫」時，手機沒有辨識模型、辨識失敗或使用舊版 App，可把筆跡圖片送出辨識，算一張拍照額度；手寫圖片不一定縮到 1600 像素</td><td>同上，由 Gemini 認出照片上的文字並翻譯（菜單藥妝模式另外產生逐項說明）</td><td>同上</td></tr>
+<tr><td>Play Integrity 驗證碼與「裝置 ID＋一次性亂數」的 SHA-256 雜湊</td><td>App 啟動時先準備 Google 驗證服務；免費版的 AI 請求會嘗試取得驗證碼</td><td>Google 與伺服器用雜湊核對請求，用來辨識假冒 App；目前伺服器只記結果，不阻擋</td><td>驗證碼處理後丟棄；雜湊在伺服器記憶體用於辨識重送，滿約 20 分鐘後在下次驗證時清除（重啟也會清除），結果記在用量紀錄</td></tr>
 <tr><td>裝置識別碼（Android ID）</td><td>每次連到翻譯伺服器（AI 翻譯、拍照翻譯、查詢剩餘次數）</td><td>計算每台裝置的每日免費次數與每月上限。伺服器收到後先做單向雜湊（SHA-256 取前 16 碼），只用雜湊後的值</td><td>雜湊後的值記在用量紀錄裡，見下一列</td></tr>
 <tr><td>用量紀錄：雜湊後的裝置識別碼（訂閱者改記雜湊後的購買憑證，同樣是 SHA-256 取前 16 碼）、方案（免費／進階／專業）、功能種類、時間、語言代碼與情境、字數或圖片大小、認出幾個文字區塊、AI 模型用掉的 token 數、耗時、錯誤種類。<b>不含</b>文字或照片內容</td><td>伺服器每呼叫一次 AI 模型時產生</td><td>存在我們的伺服器，用來計算你這一期的剩餘次數、估算 AI 成本、防止濫用。不提供給第三方</td><td>最長 12 個月，之後刪除</td></tr>
 <tr><td>IP 位址</td><td>每次連線</td><td>每個 IP 每天的次數上限，防止濫用；不拿來推算你的位置</td><td>只在伺服器記憶體，每天台灣時間午夜清空（伺服器重啟也會清空），不寫進用量紀錄</td></tr>
 <tr><td>訂閱的購買憑證（purchase token，Google Play 發的一串代碼，不含姓名、信箱或付款資訊）</td><td>有訂閱時，連到翻譯伺服器的請求會帶上</td><td>伺服器拿它向 Google Play 確認訂閱是否有效、屬於哪個方案</td><td>憑證原文與驗證結果只暫存在伺服器記憶體（每小時至少重新驗證一次；同時記下用過這筆訂閱的雜湊裝置識別碼，用來限制一筆訂閱可用的裝置數），不寫進硬碟，伺服器重啟就清空。寫進用量紀錄的只有憑證的雜湊值，見上方「用量紀錄」</td></tr>
-<tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 email，以及 App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 email 才會回信；不送給 Gemini 或其他第三方。不會附上你的翻譯內容、照片或歷史紀錄</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
+<tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 email，以及 App 套件名、類別、時間、App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 email 才會回信；不送給 Gemini 或其他第三方。不會附上你的翻譯內容、照片或歷史紀錄</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
 </table>
-<p>伺服器發生錯誤時只記錄錯誤類型，不記錄文字、照片、裝置識別碼或 IP。上表的資料不會出售、不用於廣告；除了代我們處理翻譯的 Google Gemini 與驗證訂閱的 Google Play，不會給其他第三方。免費版廣告由 Google AdMob 另外處理，見下方「廣告（免費版）」。App 與伺服器之間以 HTTPS 加密傳輸。我們的伺服器設在台灣。</p>
+<p>AI 請求出錯時記錄端點、錯誤類型與代碼，不記錄文字、照片、裝置識別碼或 IP。其他伺服器錯誤可能記錄錯誤訊息或程式位置。上表的資料不會出售、不用於廣告；Google Gemini 代我們處理翻譯，Google Play 處理訂閱與完整性驗證；你輸入的網站也會直接收到連線。免費版廣告由 Google AdMob 另外處理，見下方「廣告（免費版）」。App 與伺服器之間以 HTTPS 加密傳輸。我們的伺服器設在台灣。</p>
 
 <h2>Google Gemini</h2>
 <p>我們使用 Gemini API 的付費服務。依 Google 的 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 附加服務條款</a>，付費服務的內容與回應<b>不會被拿來改進 Google 的產品或訓練模型</b>；Google 會保留一段有限期間，只用於偵測違反使用政策的行為與法律要求的揭露。文字與照片可能在 Google 設有設施的國家暫存處理。</p>
@@ -45,29 +45,29 @@ hr{margin:3em 0}.muted{color:#667}
 <table>
 <tr><th>功能</th><th>怎麼處理</th></tr>
 <tr><td>免費的文字翻譯、語言偵測（離線翻譯）</td><td>用 Google ML Kit 在手機上完成，要翻譯的文字不會離開手機。第一次用到某個語言時，ML Kit 會從 Google 下載該語言的語言包（約 30MB）。ML Kit 元件本身會向 Google 傳送不含翻譯內容的診斷與使用統計（例如裝置型號與系統版本、App 套件名與版本、不能識別個人的安裝識別碼、效能數據、錯誤代碼），詳見 Google 的 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 資料揭露說明</a>。</td></tr>
-<tr><td>手寫辨識</td><td>支援的語言用 Google ML Kit 在手機上辨識，筆跡不會離開手機；第一次用到某個語言時會先問你，再從 Google 下載手寫模型（約 20MB）。手機上不能辨識時，改照上表「照片」那列把筆跡圖片送出辨識。</td></tr>
-<tr><td>語音辨識（說話翻譯、對話）</td><td>由手機系統的語音辨識服務處理（多數 Android 手機是 Google 語音服務），聲音不經過我們的伺服器，App 也不儲存錄音。依你的手機設定，聲音可能由該服務在裝置上或送到服務提供者的伺服器辨識，適用該服務自己的隱私權政策。辨識出來的文字才會拿去翻譯（免費版在手機上翻，你按「AI 重翻」的那一段才送出；AI 翻譯照上表送出）。</td></tr>
+<tr><td>手寫辨識</td><td>手機已有辨識模型時用 Google ML Kit 在手機上辨識，筆跡不會離開手機；第一次用到某個語言時會先問你，再從 Google 下載手寫模型（約 20MB）。沒有模型、辨識失敗或使用舊版 App 時，可照上表「照片」那列送出，算一張拍照額度。</td></tr>
+<tr><td>語音辨識（說話翻譯、對話、長時間轉錄）</td><td>由手機系統的語音辨識服務處理（多數 Android 手機是 Google 語音服務），聲音不經過我們的伺服器，App 也不儲存錄音。依你的手機設定，聲音可能由該服務在裝置上或送到服務提供者的伺服器辨識，適用該服務自己的隱私權政策。長時間轉錄會持續收音，直到暫停、停止或服務中斷，辨識文字分段送雲端翻譯；雲端無法使用時可能改在手機離線翻譯。辨識出來的文字才會拿去翻譯（免費版在手機上翻，你按「AI 重翻」的那一段才送出；AI 翻譯照上表送出）。</td></tr>
 <tr><td>朗讀</td><td>用手機系統的文字轉語音引擎念出譯文；依你手機的語音設定，部分語音可能由該引擎透過網路合成。不經過我們的伺服器。</td></tr>
 <tr><td>繁體／簡體與台灣用語轉換</td><td>在手機上完成，不連網。</td></tr>
 </table>
 
-<h2>只存在手機上的資料</h2>
+<h2>存在手機上的資料</h2>
 <table>
 <tr><th>資料</th><th>用途</th><th>存放</th></tr>
 <tr><td>翻譯紀錄與收藏（原文、譯文、語言、情境、對話的每一句、拍照翻譯的文字區塊與說明）</td><td>收藏與歷史分頁</td><td>App 內的資料庫；沒收藏的只留最近 1000 筆</td></tr>
 <tr><td>拍照翻譯的縮圖</td><td>歷史裡的小圖</td><td>App 的私有資料夾；刪掉紀錄就一併刪除</td></tr>
 <tr><td>設定（常用語言、語速、同意時間、第一次開啟 App 的時間）、剩餘次數快取、訂閱與去除廣告的購買狀態</td><td>記住你的選擇、顯示剩餘次數、決定要不要顯示廣告</td><td>App 內的資料庫</td></tr>
 </table>
-<p>沒有帳號、沒有雲端同步。如果你在手機開了 Android 系統備份，系統會把 App 資料加密備份到<b>你自己的</b> Google 帳戶，換手機時可還原。這是 Android 的功能，我們看不到這些備份；不想備份可在系統設定關閉。</p>
+<p>沒有帳號、沒有雲端同步。如果你在手機開了 Android 系統備份，系統會把 App 資料加密備份到<b>你自己的</b> Google 帳戶，換手機時可還原。這是 Android 的功能，我們看不到這些備份；不想備份可在系統設定關閉。你也可主動匯出紀錄，App 會先建立快取檔，再由你選擇分享目的地。</p>
 
 <h2>權限</h2>
 <ul>
 <li><b>相機</b>：只在你用「拍照翻譯」拍照或開著「即時鏡頭」時使用。第一次會先說明用途；不允許也能從相簿選照片。</li>
 <li><b>相簿</b>：使用系統的照片選擇器，App 只拿得到你選的那一張。</li>
-<li><b>麥克風</b>：只在你按下麥克風（說話翻譯、對話）收音時使用。第一次會先說明用途；不允許也能改用打字。App 不在背景收音。</li>
+<li><b>麥克風</b>：只在你按下麥克風（說話翻譯、對話、長時間轉錄）收音時使用；長時間轉錄持續收音到暫停、停止或服務中斷。第一次會先說明用途；不允許也能改用打字。App 不在背景收音。</li>
 <li><b>通知</b>：選用，只用來在免費試用到期前一天提醒你。提醒只在這支手機上排程，不經過任何伺服器，也不用來推播廣告。</li>
 <li><b>廣告 ID</b>（<code>com.google.android.gms.permission.AD_ID</code>）：由 Google Mobile Ads SDK 使用，只在免費版顯示廣告時讀取；可在系統設定重設或刪除。</li>
-<li><b>網路</b>：只用來送出上面列出的請求、下載語言包，以及免費版載入廣告。</li>
+<li><b>網路</b>：用於上述請求、下載模型與語言包及載入廣告。網頁翻譯會直接連到你輸入的網站，網站會看到你的 IP；網址不送我們的伺服器，段落則送雲端翻譯。連線檢查會連到 clients3.google.com，不含翻譯文字。</li>
 </ul>
 
 <h2>付費</h2>
@@ -78,7 +78,7 @@ hr{margin:3em 0}.muted{color:#667}
 
 <h2>刪除資料</h2>
 <p>手機上的資料：收藏分頁可以逐筆刪除，或按「清除全部歷史」一次清掉歷史（收藏不會被清除，要逐筆刪除）。要全部刪除，到系統「設定 → 應用程式 → 譯途 → 儲存空間 → 清除資料」，或直接解除安裝 App。</p>
-<p>伺服器上的資料：伺服器不保存你的文字或照片，IP 每天自動清空。用量紀錄不含內容、只有雜湊後的裝置識別碼或購買憑證，最長保留 12 個月後刪除；想提前刪除，請寫信到聯絡信箱，我們會告訴你怎麼提供裝置識別碼，找到對應的紀錄後刪除。你送出的回報或建議也可以來信要求刪除，請附上大約送出時間或內容。</p>
+<p>伺服器上的資料：伺服器不保存你的文字或照片，IP 每天自動清空。用量紀錄不含內容、只有雜湊後的裝置識別碼或購買憑證，最長保留 12 個月後刪除；想提前刪除請來信：免費使用者可依我們的說明提供裝置識別碼；訂閱者請附 Google Play 訂單編號，不要寄購買憑證。帳本沒有訂單編號，無法直接用它找到訂閱紀錄；我們會先確認可否透過 Google Play 找到對應資料，能確認才刪除。每日備份同樣在滿 12 個月的月份刪除，提前刪除時也須手動清理備份。你送出的回報或建議也可以來信要求刪除，請附上大約送出時間或內容。</p>
 
 <h2>翻譯聲明</h2>
 <p>譯文由機器產生，可能有錯。菜單藥妝模式裡的成分、過敏原與用法說明僅供參考，用藥請詢問藥師或醫師。</p>
@@ -93,27 +93,27 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-30 | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>There are no accounts. Your translation history, favorites and photo thumbnails stay on your phone. Text translation in the free plan happens on your phone; only when you tap “AI retranslate” is that one piece of text sent to our server for AI translation, and it is not kept. When you use AI translation (text, voice and conversation translation for subscribers) or photo translation, that text or photo is likewise sent through our server to Google Gemini. Our server does not keep the text or photos; it only records a usage entry that contains no content. Only a problem report or suggestion you choose to send is kept. The free plan shows one Google AdMob ad in the History and Phrasebook lists (never while you are translating); subscribing or buying “Remove ads” turns ads off. We do not sell data, and apart from AdMob there are no advertising or analytics tracking SDKs.</p>
+<p>There are no accounts. Your translation history, favorites and photo thumbnails are stored on your phone and may also be included in system backups or exports you choose to make. Text translation in the free plan happens on your phone; only when you tap “AI retranslate” is that one piece of text sent to our server for AI translation, and it is not kept. When you use AI translation (text, voice and conversation translation for subscribers) or photo translation, that text or photo is likewise sent through our server to Google Gemini. Our server does not keep the text or photos; it only records a usage entry that contains no content. Only a problem report or suggestion you choose to send is kept. The free plan shows one Google AdMob ad in the History list (never while you are translating); subscribing or buying “Remove ads” turns ads off. We do not sell data, and apart from AdMob there are no advertising or analytics tracking SDKs.</p>
 
 <h2>Data that leaves your phone</h2>
 <table>
 <tr><th>Data</th><th>When it is sent</th><th>Where it goes and why</th><th>How long it is kept</th></tr>
-<tr><td>The text to translate (up to 2,000 characters per request), with the source and target languages and the context you picked</td><td>When a subscriber uses AI translation (typed text, or text recognized from speech or a conversation), or taps a word in a translation to see alternatives (the word, the original text and the translation are sent). In the free plan, text is translated on your phone and is only sent when you tap “AI retranslate”, for that one piece of text</td><td>Our translation server forwards it to the Google Gemini API, which translates it; the result is sent back to the app</td><td>Our server handles it in memory for that one request and never writes it to disk. For Google, see "Google Gemini" below</td></tr>
-<tr><td>A photo (JPEG resized to 1600 px on the long side before sending), with the target language and mode (general / menu &amp; drugstore)</td><td>When you take or pick a photo in Photo translation; in Live camera (a subscriber feature), the app automatically captures and sends one camera frame each time you hold the phone steady, and stops when you pause or leave the screen; also the image of your strokes in Handwriting, when the phone cannot recognize that language itself</td><td>Same as above; Gemini reads the text in the photo and translates it (menu &amp; drugstore mode also produces item-by-item notes)</td><td>Same as above</td></tr>
-<tr><td>Play Integrity token (generated by Google Play services on your phone; it says whether this app was installed from Google Play and whether the device has been tampered with, and is tied to a check value made from the device identifier and a one-time number; it contains no text, photos or account details)</td><td>Each AI request in the free plan</td><td>Stopping fake apps from using up the free allowance; our server hands it to Google to decode and only looks at the verdict</td><td>The token is not stored and is discarded after the request; only the verdict (for example “ok”) is kept in the usage log</td></tr>
+<tr><td>The text to translate (up to 2,000 characters per request), with the source and target languages and applicable options such as context, tone, reading, interface language and draft ID</td><td>When a subscriber uses AI translation (typed text, or text recognized from speech or a conversation), or taps a word in a translation to see alternatives (the word, the original text and the translation are sent). Web page passages and long transcription text are also sent in segments; text shared from another app or pasted from the clipboard is sent when you use AI translation. Free translation normally runs on your phone; only the text you tap “AI retranslate” on is sent, up to 5 times a day</td><td>Our translation server forwards it to the Google Gemini API, which translates it; the result is sent back to the app</td><td>Our server handles it in memory for that one request and never writes it to disk. For Google, see "Google Gemini" below</td></tr>
+<tr><td>A photo (JPEG resized to 1600 px on the long side before sending), with the target language and mode (general / menu &amp; drugstore)</td><td>When you take or pick a photo in Photo translation; in Live camera (a subscriber feature), the app automatically captures and sends one camera frame each time you hold the phone steady, and stops when you pause or leave the screen; also the image of your strokes in Handwriting if the model is missing, recognition fails or you use an older app version; this counts as one photo allowance and is not necessarily resized to 1600 px</td><td>Same as above; Gemini reads the text in the photo and translates it (menu &amp; drugstore mode also produces item-by-item notes)</td><td>Same as above</td></tr>
+<tr><td>Play Integrity token and the SHA-256 hash of the device ID plus a one-time nonce</td><td>The app prepares Google's verification service at startup and attempts to obtain a token for free-plan AI requests</td><td>Google and our server use the hash to check requests and identify fake apps; the server currently only logs the result and does not block requests</td><td>The token is discarded after processing; the server keeps the hash in memory to identify replays, clearing it on the next verification after about 20 minutes or on restart and records the verdict in the usage log</td></tr>
 <tr><td>Device identifier (Android ID)</td><td>Each request to the translation server (AI translation, photo translation, checking what you have left)</td><td>Counting each device's daily free allowance and monthly limit. The server applies a one-way hash (first 16 hex characters of SHA-256) on arrival and only uses the hashed value</td><td>The hashed value is stored in the usage log; see the next row</td></tr>
 <tr><td>Usage log: hashed device identifier (for subscribers, the hashed purchase token instead, also the first 16 hex characters of SHA-256), plan (free / Premium / Pro), feature type, time, language codes and context, character count or image size, number of text blocks found, AI model token counts, duration, error type. It does <b>not</b> contain any text or photo content</td><td>Created each time the server calls the AI model</td><td>Stored on our server to work out what you have left in the current period, estimate AI costs and prevent abuse. Not given to any third party</td><td>Up to 12 months, then deleted</td></tr>
 <tr><td>IP address</td><td>Each connection</td><td>Daily per-IP limit to prevent abuse; never used to work out your location</td><td>Server memory only; cleared every day at midnight Taiwan time (and whenever the server restarts). Not written to the usage log</td></tr>
 <tr><td>Subscription purchase token (a code issued by Google Play; it contains no name, email or payment details)</td><td>If you subscribe, it is attached to requests to the translation server</td><td>The server uses it to ask Google Play whether the subscription is active and which plan it is</td><td>The token itself and the verification result are held only in server memory (re-verified at least once an hour; the hashed device identifiers that used the subscription are kept alongside to limit how many devices can share one subscription). They are never written to disk and are cleared when the server restarts. Only a hash of the token is written to the usage log; see "Usage log" above</td></tr>
-<tr><td>What you write in Settings → Report a problem / suggestion (up to 1000 characters), the optional email, plus app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Never sent to Gemini or any other third party. Your translations, photos and history are not attached</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
+<tr><td>What you write in Settings → Report a problem / suggestion (up to 1000 characters), the optional email, plus app package name, category, time, app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Never sent to Gemini or any other third party. Your translations, photos and history are not attached</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
 </table>
-<p>When an error happens, the server logs only the type of error, never text, photos, device identifiers or IP addresses. The data above is never sold, never used for advertising, and never given to any third party other than Google Gemini, which processes translations for us, and Google Play, which verifies subscriptions. Ads in the free plan are handled separately by Google AdMob; see “Ads (free plan)” below. Traffic between the app and our servers is encrypted with HTTPS. Our servers are located in Taiwan.</p>
+<p>For AI request errors, the server logs the endpoint, error type and code, not text, photos, device identifiers or IP addresses. Other server errors may log an error message or code location. The data above is never sold, never used for advertising, and Google Gemini processes translations for us, Google Play handles subscription and integrity checks, and the websites you enter receive connections directly. Ads in the free plan are handled separately by Google AdMob; see “Ads (free plan)” below. Traffic between the app and our servers is encrypted with HTTPS. Our servers are located in Taiwan.</p>
 
 <h2>Google Gemini</h2>
 <p>We use the paid Gemini API service. Under Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>, content and responses sent to the paid service <b>are not used to improve Google's products or train models</b>. Google keeps them for a limited period solely to detect violations of its usage policy and for legally required disclosures. Text and photos may be processed transiently in any country where Google has facilities.</p>
 
 <h2>Ads (free plan)</h2>
-<p>The free plan shows one native ad, labeled “Ad”, in the History and Phrasebook lists. Ads are served by Google AdMob (the Google Mobile Ads SDK). There are no ads on the translate, photo, voice or conversation screens, and no full-screen or pop-up ads. No ads are shown for the first 3 days after install. If you subscribe to Premium or Pro, or buy “Remove ads”, ads are no longer shown and the app no longer requests ads from AdMob.</p>
+<p>The free plan shows one native ad, labeled “Ad”, in the History list. Ads are served by Google AdMob (the Google Mobile Ads SDK). There are no ads on the translate, photo, voice or conversation screens, and no full-screen or pop-up ads. No ads are shown for the first 3 days after install. If you subscribe to Premium or Pro, or buy “Remove ads”, ads are no longer shown and the app no longer requests ads from AdMob.</p>
 <p>When ads are shown, Google's SDK collects the following directly from your phone and sends it to Google: device identifiers such as the advertising ID, your IP address (used to estimate your approximate location, such as city level), your interactions with ads (views and taps), and app diagnostics and performance data (such as crash logs and launch time). Google uses this data to serve and measure ads and to prevent fraud and abuse, and, depending on your settings, to show personalized ads. This data does not pass through our server and we cannot see it. We never give your translations, photos or history to the ad system. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <p>Your choices: reset or delete your advertising ID in your phone's Settings → Google → Ads (or Settings → Privacy → Ads); once deleted, you will not get personalized ads. Users in the European Economic Area, the United Kingdom and Switzerland see a consent form before the first ad and can change their choice at any time in the app under Settings → Privacy options. Or subscribe, or buy “Remove ads”, to see no ads at all.</p>
 
@@ -121,29 +121,29 @@ hr{margin:3em 0}.muted{color:#667}
 <table>
 <tr><th>Feature</th><th>How it is handled</th></tr>
 <tr><td>Free text translation and language detection (offline translation)</td><td>Done on your phone with Google ML Kit; the text you translate does not leave the phone. The first time you use a language, ML Kit downloads its language pack (about 30 MB) from Google. The ML Kit component itself sends Google diagnostics and usage statistics that contain no translation content (such as device model and OS version, app package name and version, per-installation identifiers that do not identify you, performance metrics and error codes). See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</td></tr>
-<tr><td>Handwriting recognition</td><td>For supported languages, done on your phone with Google ML Kit; your strokes do not leave the phone. The first time you use a language, the app asks before downloading its handwriting model (about 20 MB) from Google. If the phone cannot recognize the language, the image of your strokes is sent as described in the photo row above.</td></tr>
-<tr><td>Speech recognition (voice translation, conversation)</td><td>Handled by your phone's system speech recognition service (Speech Services by Google on most Android phones). Audio never goes through our server and the app does not store recordings. Depending on your phone's settings, that service may recognize speech on the device or send audio to its provider's servers, under that provider's own privacy policy. Only the recognized text is then translated (on the phone in the free plan, where only the text you tap “AI retranslate” on is sent; sent as described above for AI translation).</td></tr>
+<tr><td>Handwriting recognition</td><td>When the recognition model is on your phone, Google ML Kit recognizes handwriting on the phone; your strokes do not leave the phone. The first time you use a language, the app asks before downloading its handwriting model (about 20 MB) from Google. If the model is missing, recognition fails or you use an older app version, the image can be sent as described in the photo row above and counts as one photo allowance.</td></tr>
+<tr><td>Speech recognition (voice translation, conversation, long transcription)</td><td>Handled by your phone's system speech recognition service (Speech Services by Google on most Android phones). Audio never goes through our server and the app does not store recordings. Depending on your phone's settings, that service may recognize speech on the device or send audio to its provider's servers, under that provider's own privacy policy. Long transcription listens until paused, stopped or interrupted by the service, and sends recognized text in segments for cloud translation; if cloud translation is unavailable, it may fall back to offline translation on the phone. Only the recognized text is then translated (on the phone in the free plan, where only the text you tap “AI retranslate” on is sent; sent as described above for AI translation).</td></tr>
 <tr><td>Read aloud</td><td>Uses your phone's system text-to-speech engine. Depending on your phone's voice settings, some voices may be synthesized by that engine over the network. Nothing goes through our server.</td></tr>
 <tr><td>Traditional / Simplified Chinese and Taiwan wording conversion</td><td>Done on your phone, offline.</td></tr>
 </table>
 
-<h2>Data that stays on your phone</h2>
+<h2>Data stored on your phone</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
 <tr><td>Translation history and favorites (source text, translation, languages, context, each line of a conversation, text blocks and notes from photo translation)</td><td>The Saved and History tabs</td><td>Local app database; only the most recent 1000 non-favorite entries are kept</td></tr>
 <tr><td>Thumbnails of translated photos</td><td>Pictures shown in your history</td><td>App-private folder; deleted together with the entry</td></tr>
 <tr><td>Settings (preferred languages, speech rate, time of consent, time you first opened the app), cached remaining allowance, subscription and “Remove ads” purchase status</td><td>Remembering your choices, showing what you have left, and deciding whether to show ads</td><td>Local app database</td></tr>
 </table>
-<p>There are no accounts and no cloud sync. If Android system backup is turned on, Android encrypts and backs up the app's data to <b>your own</b> Google account so it can be restored on a new phone. This is an Android feature; we cannot see these backups. You can turn backup off in system settings.</p>
+<p>There are no accounts and no cloud sync. If Android system backup is turned on, Android encrypts and backs up the app's data to <b>your own</b> Google account so it can be restored on a new phone. This is an Android feature; we cannot see these backups. You can turn backup off in system settings. You can also export your records; the app first creates a cache file and you choose where to share it.</p>
 
 <h2>Permissions</h2>
 <ul>
 <li><b>Camera</b>: used only when you take a photo in Photo translation or have Live camera open. The app explains why first; if you say no, you can still pick a photo from your gallery.</li>
 <li><b>Photos</b>: uses the system photo picker, so the app only gets the one photo you choose.</li>
-<li><b>Microphone</b>: used only while you tap the microphone to speak (voice translation, conversation). The app explains why first; if you say no, you can type instead. The app never listens in the background.</li>
+<li><b>Microphone</b>: used only while you tap the microphone to speak (voice translation, conversation, long transcription); long transcription listens until paused, stopped or interrupted by the service. The app explains why first; if you say no, you can type instead. The app never listens in the background.</li>
 <li><b>Notifications</b>: optional; used only to remind you one day before a free trial ends. The reminder is scheduled on this phone only, never goes through a server, and is never used for advertising.</li>
 <li><b>Advertising ID</b> (<code>com.google.android.gms.permission.AD_ID</code>): used by the Google Mobile Ads SDK, and read only when the free plan shows ads. You can reset or delete it in system settings.</li>
-<li><b>Internet</b>: used only for the requests listed above, for downloading language packs, and for loading ads in the free plan.</li>
+<li><b>Internet</b>: used for the requests above, downloading models and language packs, and loading ads. Web translation connects directly to the website you enter, which can see your IP; the URL is not sent to our server, but passages are sent for cloud translation. A connectivity check contacts clients3.google.com without translation text.</li>
 </ul>
 
 <h2>Payments</h2>
@@ -154,7 +154,7 @@ hr{margin:3em 0}.muted{color:#667}
 
 <h2>Deleting your data</h2>
 <p>On your phone: delete entries one by one on the Saved tab, or use "Clear all history" to remove the whole history (favorites are kept and must be removed one by one). To delete everything, clear the app's data in system settings (Settings → Apps → Tripglot → Storage → Clear data) or uninstall the app.</p>
-<p>On our server: we keep no text or photos, and IP addresses are cleared automatically every day. The usage log contains no content, only a hashed device identifier or purchase token, and is deleted after at most 12 months. To have it deleted sooner, email us; we will tell you how to provide your device identifier so we can find and delete the matching entries. You can also email us to delete a report or suggestion you sent; tell us roughly when you sent it or what it said.</p>
+<p>On our server: we keep no text or photos, and IP addresses are cleared automatically every day. The usage log contains no content, only a hashed device identifier or purchase token, and is deleted after at most 12 months. To request earlier deletion, email us: free users can provide their device ID as instructed; subscribers should include their Google Play order number, not the purchase token. The log has no order number, so we cannot directly locate subscription entries with it. We will first check whether Google Play can help identify the matching data and delete it if identified. Daily backups are also deleted in the month they reach 12 months; earlier deletion also requires manually clearing the backup. You can also email us to delete a report or suggestion you sent; tell us roughly when you sent it or what it said.</p>
 
 <h2>Translation disclaimer</h2>
 <p>Translations are machine-generated and may contain errors. Ingredient, allergen and usage notes in menu &amp; drugstore mode are for reference only; ask a pharmacist or doctor about medicines.</p>
